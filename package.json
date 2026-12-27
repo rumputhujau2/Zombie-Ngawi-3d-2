@@ -2,9 +2,6 @@
   "name": "malam-mayat-3d",
   "version": "1.0.0",
   "private": true,
-  "scripts": {
-    "build": "echo Build selesai"
-  },
   "dependencies": {
     "@capacitor/core": "^7.4.3",
     "@capacitor/android": "^7.4.3"
